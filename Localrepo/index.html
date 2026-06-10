@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/javascript-astar/0.4.1/astar.min.js" integrity="sha512-e7hkz0LstAjub8J+2YQClmUi8ERG6CshPIs+PNBTWGYxqLc0SLvAuYqPeke8C1GJWYG2ThP0666581tWqQYwBA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body>
+    <section class="slider-container">
+        <div class="slider-images">
+add<img src="img9/1.jpg" alt="1">
+<h1>Mike</h1>
+<div class="details">
+<h2>Mike</h2>
+<p>web3 developer</p>
+</div>
+</div>
+
+<div class="slider-img">
+<img src="img9/2.jpg" alt="2">
+<h1>Mike</h1>
+<div class="details">
+<h2>Mike</h2>
+<p>web3 developer</p>
+</div>
+</div>
+
+<div class="slider-img">
+<img src="img9/3.jpg" alt="3">
+<h1>Mike</h1>
+<div class="details">
+<h2>Mike</h2>
+<p>web3 developer</p>
+</div>
+</div>
+
+<div class="slider-img active">
+<img src="img9/4.jpg" alt="4">
+<h1>Mike</h1>
+<div class="details">
+<h2>Mike</h2>
+<p>web3 developer</p>
+</div>
+</div>
+
+<div class="slider-img">
+<img src="img9/5.jpg" alt="5">
+<h1>Mike</h1>
+<div class="details">
+<h2>Mike</h2>
+<p>web3 developer</p>
+</div>
+</div>
+
+<div class="slider-img">
+<img src="img9/1.jpg" alt="6">
+<h1>Mike</h1>
+<div class="details">
+<h2>Mike</h2>
+<p>web3 developer</p>
+</div>
+</div>
+
+<div class="slider-img">
+<img src="img9/2.jpg" alt="6">
+<h1>Mike</h1>
+<div class="details">
+<h2>Mike</h2>
+<p>web3 developer</p>
+</div>
+</div>
+
+        </div>
+    </section>
+    <script> 
+jQuery(document).ready(function($){
+
+$('.slider-img').on('click', function(){
+$('.slider-img').removeClass('active');
+$(this).addClass('active')
+
+})
+
+});
+
+    </script>
+</body>
+</html>
